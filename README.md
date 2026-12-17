@@ -46,7 +46,13 @@ Ghosts checks what apps leave behind. To check an app before you trust it, see [
 
 ## Install
 
-Download `ghosts-macos-universal.tar.gz` from the [latest release](https://github.com/monsefknk/Ghosts/releases/latest), then:
+With [Homebrew](https://brew.sh):
+
+```bash
+brew install monsefknk/tap/ghosts
+```
+
+Or download `ghosts-macos-universal.tar.gz` from the [latest release](https://github.com/monsefknk/Ghosts/releases/latest), then:
 
 ```bash
 tar -xzf ghosts-macos-universal.tar.gz
@@ -112,7 +118,7 @@ Needs macOS 13 or later and Xcode 16 or later.
 
 - [ ] Login items registered with `SMAppService`, if macOS gets a way to read them without admin rights
 - [ ] `ghosts remove <label>`, with a confirmation, instead of printed commands
-- [ ] A Homebrew tap
+- [x] A Homebrew tap: `brew install monsefknk/tap/ghosts`
 
 ## Known limitations
 
